@@ -100,6 +100,12 @@ logger:
 #    refresh: 0s
 #    files:
 #      - matrix-esphome/hardware/guition_7_0.yaml
+#  voice:
+#    url: https://github.com/sesarhayo-sys/matrix-esphome.git
+#    ref: main
+#    refresh: 0s
+#    files:
+#      - matrix-esphome/voice/assistant_overlay.yaml
 
 ### USE LOCAL MODULES (read description https://github.com/sesarhayo-sys/matrix-esphome/blob/main/README.md) #######
 
